@@ -20,6 +20,8 @@ Unser Zuhause zeigt alle drei Apps in einem Fenster mit fester Navigation. Einga
 
 ## Entwicklung und Veröffentlichung
 
+Die [Gemini-Umstellung vom 2. Dezember 2026](docs/gemini-carbon-2026-12-02.md) ersetzt Argon durch Carbon und bewahrt Modellfreigaben und gespeicherte Auswahlen. Die gemeinsame Datenbankmigration betrifft auch Rezepte; Abnehmen und Zuhause verwenden weiterhin ihre bestehende Flash-Lite-Anbindung.
+
 Dieser Checkout enthält die ausgelieferten statischen Dateien einschließlich `app.js`, `help.js` und des auf `/garten/` begrenzten Service Workers. Syntaxprüfung: `node --check app.js`. GitHub Pages veröffentlicht `main` aus dem Repository-Hauptverzeichnis. Beim Ändern der ausgelieferten Dateien die Versionskennung aktualisieren und Browser-/Service-Worker-Aktualisierungen prüfen. Supabase-Funktionen und vorhandene Migrationen unter `supabase/` gehören zum bereits gemeinsam verwendeten Gartenprojekt; keine ungeprüften Schema-Pushes aus einem Teilprojekt durchführen.
 
 Private Backups, Tokens, echte Nutzeridentitäten und Gesundheitsdaten gehören nicht in dieses öffentliche Repository. Der JSON-Export ersetzt keine vollständige Datenbank-/Storage-Sicherung. [Plattformprüfung](https://github.com/marcelkometz-web/abnehmen/blob/main/docs/plattformen-und-performance-2026-10-31.md) · [Datenbankprüfung](https://github.com/marcelkometz-web/abnehmen/blob/main/docs/datenbankpruefung-2026-10-31.md).

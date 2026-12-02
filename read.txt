@@ -225,6 +225,12 @@ Normale iPhone-Web-Apps unterstützen diese Vibration API nicht.
 Die sichtbare Rückmeldung beim Antippen bleibt verfügbar.
 
 OPTIONALE KI: EIGENE WAHL ZWISCHEN CHATGPT UND GEMINI
+Gemini 4 Argon wird durch Gemini 4 Carbon ersetzt. Bisherige Modellwahlen
+und Freigaben werden übernommen. Carbon kann mehr Denktokens verbrauchen
+und länger brauchen; für Alltagsfragen ist Flash meist sparsamer. Bei einer
+unvollständigen Antwort die Frage vereinfachen oder Flash wählen. Es gibt
+keinen automatischen kostenpflichtigen Wiederholungsversuch.
+
 Unter „Familie & Konto → Meine KI“ wählt jedes Mitglied selbst:
 - ChatGPT / OpenAI
 - Google Gemini
